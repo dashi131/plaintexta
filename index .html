@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的导航页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, sans-serif;
+            background: #121212;
+            color: #fff;
+            min-height: 100vh;
+            padding: 60px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        .desc {
+            color: #aaa;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 16px;
+        }
+        .nav-item {
+            background: #1e1e1e;
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        .nav-item:hover {
+            background: #2d7dff;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>我的导航</h1>
+        <p class="desc">一键直达常用网站</p >
+
+        <div class="nav-grid">
+            <a class="nav-item" href=" ">百度</a >
+            <a class="nav-item" href="https://www.bilibili.com">B站</a >
+            <a class="nav-item" href="https://www.zhihu.com">知乎</a >
+            <a class="nav-item" href="https://www.douyin.com">抖音</a >
+            <a class="nav-item" href="https://www.qq.com">QQ</a >
+            <a class="nav-item" href="https://www.163.com">网易</a >
+            <a class="nav-item" href="https://www.taobao.com">淘宝</a >
+            <a class="nav-item" href="https://www.jd.com">京东</a >
+            <a class="nav-item" href="https://www.weibo.com">微博</a >
+            <a class="nav-item" href="https://www.baidu.com">网盘</a >
+            <a class="nav-item" href="https://github.com">GitHub</a >
+            <a class="nav-item" href="https://www.baidu.com">更多</a >
+        </div>
+    </div>
+</body>
+</html>
